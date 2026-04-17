@@ -1,0 +1,34 @@
+@synapse_order_router_HostAddress = http://localhost:8000
+
+GET {{synapse_order_router_HostAddress}}/api/suppliers
+Accept: application/json
+
+###
+
+GET {{synapse_order_router_HostAddress}}/api/products
+Accept: application/json
+
+###
+
+POST {{synapse_order_router_HostAddress}}/api/route
+Content-Type: application/json
+
+{
+  "order_id": "ORD-001",
+  "customer_zip": "10015",
+  "mail_order": false,
+  "items": [
+    {
+      "product_code": "WC-STD-001",
+      "quantity": 1
+    },
+    {
+      "product_code": "OX-PORT-024",
+      "quantity": 1
+    }
+  ],
+  "priority": "standard",
+  "notes": "Sample payload from data/sample_orders.json"
+}
+
+###

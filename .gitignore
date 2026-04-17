@@ -1,0 +1,28 @@
+# Build outputs
+**/bin/
+**/obj/
+
+# Test outputs
+**/TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# User/IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Logs and local outputs
+*.log
+test_results.txt
+
+# Local tooling caches
+.nuget/
