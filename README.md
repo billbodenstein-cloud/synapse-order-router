@@ -122,7 +122,7 @@ The tests use the CSV and sample order files from `data/` to verify validation, 
 ## Notes
 
 - The CSV parser supports quoted values and embedded commas.
-- Save operations currently write normalized headers.
+- It's unclear what a `service_zips` value of "00100-99999" would represent, so treated as meaning "mail-order only".
 - Request JSON uses snake_case to match the sample orders file.
 - Request `priority` is optional; missing values default to `standard`.
 - Successful route responses include `feasible=true` and a `routing` array.
